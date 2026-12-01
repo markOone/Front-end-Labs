@@ -33,3 +33,48 @@ form.addEventListener("submit", (e) => {
         form.reset();
     }
 });
+
+const variant = 8;
+const colorPicker = document.getElementById("color-picker");
+const grid = document.getElementById("grid");
+
+function getRandomColor() {
+    const r = Math.floor(Math.random() * 256);
+    const g = Math.floor(Math.random() * 256);
+    const b = Math.floor(Math.random() * 256);
+    return `rgb(${r}, ${g}, ${b})`;
+}
+
+let number = 1;
+
+for (let row = 0; row < 6; row++) {
+    const tr = document.createElement("tr");
+
+    for (let col = 0; col < 6; col++) {
+        const td = document.createElement("td");
+        td.textContent = number;
+
+        if (number === variant) {
+            td.addEventListener("mouseenter", () => {
+                td.style.backgroundColor = getRandomColor();
+            });
+
+            td.addEventListener("click", () => {
+                td.style.backgroundColor = colorPicker.value;
+            });
+
+            td.addEventListener("dblclick", () => {
+                for (let c = col; c < 6; c += 2) {
+                    for (let r = 0; r < 6; r++) {
+                        grid.rows[r].cells[c].style.backgroundColor = colorPicker.value;
+                    }
+                }
+            });
+        }
+
+        tr.appendChild(td);
+        number++;
+    }
+
+    grid.appendChild(tr);
+}
