@@ -7,3 +7,4 @@
   - [Flex](https://markoone.github.io/Front-end-Labs/lab3/flex/)
 - [Лабораторна робота №4](https://markoone.github.io/Front-end-Labs/lab4/)
 - [Лабораторна робота №5](https://markoone.github.io/Front-end-Labs/lab5/)
+- [Лабораторна робота №6](https://markoone.github.io/Front-end-Labs/lab6/)
