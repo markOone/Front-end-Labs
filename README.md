@@ -8,3 +8,4 @@
 - [Лабораторна робота №4](https://markoone.github.io/Front-end-Labs/lab4/)
 - [Лабораторна робота №5](https://markoone.github.io/Front-end-Labs/lab5/)
 - [Лабораторна робота №6](https://markoone.github.io/Front-end-Labs/lab6/)
+- [Лабораторна робота №7](https://markoone.github.io/Front-end-Labs/lab7/dist/)
