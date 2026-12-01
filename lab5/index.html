@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang='en'>
+
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <meta name="description" content="Лабораторна №5">
+    <meta name="keywords" content="HTML, Front-end, lab">
+    <title>Кириченко М. В. ІМ-41</title>
+    <link rel='stylesheet' href='style.css'>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="wrapper">
+        <form novalidate>
+            <h1>Форма</h1>
+            <p>Усі поля є обов'язковими до заповнення</p>
+
+            <p>
+                <label for="name">ПІБ *:</label>
+                <input placeholder="Прізвище І.П." type="text" id="name" name="name" required>
+            </p>
+            <p>
+                <label for="group">Група *:</label>
+                <input placeholder="АА-00" type="text" id="group" name="group" required>
+            </p>
+            <p>
+                <label for="tel">Телефон *:</label>
+                <input placeholder="(000)-000-00-00" type="tel" id="tel" name="tel" required>
+            </p>
+            <p>
+                <label for="faculty">Факультет *:</label>
+                <input placeholder="AAAA" type="text" id="faculty" name="faculty" required >
+            </p>
+            <p>
+                <label for="address">Адреса *:</label>
+                <input placeholder="м. Київ" type="text" id="address" name="address" required >
+            </p>
+            <p>
+                <button type="submit">Відправити форму</button>
+            </p>
+        </form>
+        <div id="output">
+            <h1>Введені дані</h1>
+            <p class="output"><strong>ПІБ:</strong> <span id="out-name"></span></p>
+            <p class="output"><strong>Група:</strong> <span id="out-group"></span></p>
+            <p class="output"><strong>Телефон:</strong> <span id="out-tel"></span></p>
+            <p class="output"><strong>Факультет:</strong> <span id="out-faculty"></span></p>
+            <p class="output"><strong>Адреса:</strong> <span id="out-address"></span></p>
+        </div>
+    </div>
+</body>
+
+</html>
