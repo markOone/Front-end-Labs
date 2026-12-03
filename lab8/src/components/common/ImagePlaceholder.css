@@ -1,0 +1,42 @@
+.image-slot {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: linear-gradient(135deg, #f3f2ff 0%, #eafafe 100%);
+}
+
+.image-slot__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-slot__placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  color: var(--color-primary);
+  border: 2px dashed rgba(118, 109, 255, 0.35);
+  border-radius: inherit;
+  text-align: center;
+}
+
+.image-slot__icon {
+  width: 40px;
+  height: 40px;
+  opacity: 0.75;
+}
+
+.image-slot__label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-text);
+  word-break: break-word;
+}

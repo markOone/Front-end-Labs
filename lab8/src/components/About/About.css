@@ -1,0 +1,122 @@
+.about {
+  padding: 100px 0 120px;
+  background: var(--color-white);
+}
+
+.about__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.about__title {
+  font-size: 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+  margin-bottom: 18px;
+}
+
+.about__description {
+  font-size: 16px;
+  line-height: 1.625;
+  color: var(--color-text);
+  margin-bottom: 40px;
+}
+
+.about__stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.stat-card {
+  border: 1px solid var(--color-border);
+  border-radius: 5px;
+  padding: 22px 20px;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.25s ease;
+}
+
+.stat-card:hover {
+  box-shadow: var(--shadow-card);
+}
+
+.stat-card__icon {
+  width: 24px;
+  height: 24px;
+  color: var(--color-primary);
+  margin-bottom: 16px;
+}
+
+.stat-card__value {
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--color-heading);
+  margin-bottom: 6px;
+}
+
+.stat-card__label {
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.about__skills {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.skill-item__header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--color-heading);
+}
+
+.skill-item__track-outer {
+  padding: 5px;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+}
+
+.skill-item__track-inner {
+  height: 10px;
+  background-color: var(--color-track);
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.skill-item__fill {
+  height: 100%;
+  background: var(--gradient-primary);
+  border-radius: 5px;
+}
+
+@media (max-width: 991px) {
+  .about {
+    padding: 72px 0;
+  }
+
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+}
+
+@media (max-width: 575px) {
+  .about__stats {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .about__title {
+    font-size: 28px;
+  }
+}

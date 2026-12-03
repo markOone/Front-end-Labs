@@ -1,0 +1,141 @@
+.experience {
+  padding: 120px 0;
+  background: var(--gradient-primary);
+  color: var(--color-white);
+}
+
+.experience__tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 90px;
+}
+
+.experience__tab {
+  min-width: 170px;
+  height: 50px;
+  padding: 0 32px;
+  border-radius: 5px;
+  border: 0;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  background: rgba(255, 255, 255, 0.12);
+  color: var(--color-white);
+  transition: background 0.25s ease, color 0.25s ease;
+}
+
+.experience__tab--active {
+  background: var(--color-white);
+  color: var(--color-heading);
+}
+
+.timeline {
+  position: relative;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 46%;
+  width: 5px;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.timeline__list {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+}
+
+.timeline__item {
+  position: relative;
+  display: grid;
+  grid-template-columns: 46% 1fr;
+  align-items: start;
+}
+
+.timeline__period {
+  padding-right: 42px;
+  padding-top: 22px;
+  text-align: right;
+  font-size: 16px;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.timeline__marker {
+  position: absolute;
+  left: 46%;
+  top: 28px;
+  width: 16px;
+  height: 16px;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.timeline__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--color-white);
+}
+
+.timeline__details {
+  padding-left: 42px;
+}
+
+.timeline__org {
+  font-size: 21px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-white);
+  margin-bottom: 14px;
+}
+
+.timeline__meta {
+  font-size: 16px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.78);
+}
+
+@media (max-width: 767px) {
+  .experience {
+    padding: 80px 0;
+  }
+
+  .experience__tabs {
+    margin-bottom: 56px;
+  }
+
+  .timeline::before {
+    left: 16px;
+  }
+
+  .timeline__item {
+    grid-template-columns: 1fr;
+    padding-left: 46px;
+  }
+
+  .timeline__marker {
+    left: 16px;
+    top: 6px;
+  }
+
+  .timeline__period {
+    padding: 0 0 8px;
+    text-align: left;
+  }
+
+  .timeline__details {
+    padding-left: 0;
+  }
+}
