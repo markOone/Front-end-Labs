@@ -1,0 +1,139 @@
+.projects {
+  padding: 120px 0;
+  background-color: var(--color-white);
+}
+
+.projects__filters {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 36px;
+  margin-bottom: 50px;
+}
+
+.projects__filter-btn {
+  background: transparent;
+  border: 0;
+  padding: 0;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  text-transform: uppercase;
+  color: var(--color-heading);
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.projects__filter-btn:hover,
+.projects__filter-btn--active {
+  color: var(--color-primary);
+}
+
+.projects__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 44px 30px;
+}
+
+.project-card__media {
+  position: relative;
+  aspect-ratio: 1 / 1;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.project-card__image {
+  border-radius: 5px;
+}
+
+.project-card__overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(118, 109, 255, 0.85) 0%, rgba(136, 243, 255, 0.85) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  pointer-events: none;
+}
+
+.project-card__media:hover .project-card__overlay {
+  opacity: 1;
+}
+
+.project-card__overlay-badge {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  color: var(--color-white);
+  font-size: 28px;
+  line-height: 56px;
+  text-align: center;
+}
+
+.project-card__info {
+  text-align: center;
+  margin-top: 22px;
+}
+
+.project-card__title {
+  font-size: 21px;
+  font-weight: 700;
+  margin-bottom: 4px;
+  transition: color 0.2s ease;
+}
+
+.project-card:hover .project-card__title {
+  color: var(--color-primary);
+}
+
+.project-card__category {
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+.projects__actions {
+  margin-top: 56px;
+  text-align: center;
+}
+
+.projects__more-btn {
+  height: 50px;
+  padding: 0 42px;
+  border: 0;
+  border-radius: 5px;
+  background-image: var(--gradient-primary);
+  background-size: 180% auto;
+  color: var(--color-white);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-position 0.3s ease, transform 0.2s ease;
+}
+
+.projects__more-btn:hover {
+  background-position: right center;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 991px) {
+  .projects {
+    padding: 80px 0;
+  }
+
+  .projects__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 639px) {
+  .projects__filters {
+    gap: 20px;
+  }
+
+  .projects__grid {
+    grid-template-columns: 1fr;
+  }
+}

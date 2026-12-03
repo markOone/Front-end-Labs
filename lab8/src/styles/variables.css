@@ -1,0 +1,22 @@
+:root {
+  --font-heading: 'Heebo', system-ui, -apple-system, sans-serif;
+  --font-body: 'Roboto', system-ui, -apple-system, sans-serif;
+
+  --color-primary: #766dff;
+  --color-secondary: #88f3ff;
+  --gradient-primary: linear-gradient(90deg, #766dff 0%, #88f3ff 100%);
+  --gradient-primary-reverse: linear-gradient(90deg, #88f3ff 0%, #766dff 100%);
+
+  --color-heading: #222222;
+  --color-text: #777777;
+  --color-white: #ffffff;
+  --color-surface: #f9f9ff;
+  --color-border: #eeeeee;
+  --color-track: #e8e8e8;
+  --color-footer-bg: #000000;
+  --color-star: #ffc000;
+
+  --shadow-hero: 0 20px 80px rgba(153, 153, 153, 0.3);
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.08);
+  --container-width: 1140px;
+}
